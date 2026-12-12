@@ -1,0 +1,19 @@
+# Compiled C++ binaries and build artifacts
+dinh_gia_linh_kien
+dinh_gia_linh_kien_wrapper.cpp
+*.o
+*.out
+*.exe
+
+# Local vendored Python packages
+.vendor/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+create_notebook.py
+
+# Unrelated local practice documents
+*.docx
+
+# OS generated files
+.DS_Store
