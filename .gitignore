@@ -1,19 +1,35 @@
-# Compiled C++ binaries and build artifacts
-dinh_gia_linh_kien
-dinh_gia_linh_kien_wrapper.cpp
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+fuzzy_pc_pricing/__pycache__/
+
+# C/C++ compiled binaries and build artifacts
+*.so
 *.o
 *.out
 *.exe
+dinh_gia_linh_kien
+dinh_gia_linh_kien_wrapper.cpp
 
-# Local vendored Python packages
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environments & local vendor
+.env
+.venv
+env/
+venv/
 .vendor/
-__pycache__/
-*.py[cod]
-.ipynb_checkpoints/
-create_notebook.py
 
-# Unrelated local practice documents
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Unrelated local documents & temp scripts
 *.docx
+create_notebook.py
 
 # OS generated files
 .DS_Store
